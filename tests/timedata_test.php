@@ -21,6 +21,7 @@ defined('MOODLE_INTERNAL') || die();
 global $CFG;
 require_once($CFG->dirroot . '/mod/scorm/locallib.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\scormreport_timespent\timedata::class)]
 /**
  * Tests for time and status per learner and SCO.
  *

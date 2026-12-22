@@ -76,7 +76,7 @@ class report extends \mod_scorm\report {
         $data = timedata::load($scorm->id, array_keys($learners));
 
         $table = new html_table();
-        $table->attributes['class'] = 'generaltable scormreport-timespent';
+        $table->attributes['class'] = 'table generaltable scormreport-timespent';
         $table->id = 'scormreport-timespent';
         $table->head = [get_string('fullnameuser')];
         foreach ($scoes as $sco) {

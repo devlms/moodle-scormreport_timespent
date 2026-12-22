@@ -16,6 +16,7 @@
 
 namespace scormreport_timespent;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\scormreport_timespent\duration::class)]
 /**
  * Tests for SCORM time parsing.
  *
@@ -49,6 +50,7 @@ final class duration_test extends \basic_testcase {
         ];
     }
 
+    #[\PHPUnit\Framework\Attributes\DataProvider('value_provider')]
     /**
      * Each value gives the expected seconds, or null when it is not a SCORM duration.
      *

@@ -22,6 +22,7 @@ global $CFG;
 require_once($CFG->dirroot . '/mod/scorm/locallib.php');
 require_once($CFG->dirroot . '/mod/scorm/reportsettings_form.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\scormreport_timespent\report::class)]
 /**
  * Tests for the report page.
  *
